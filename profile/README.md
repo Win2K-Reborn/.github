@@ -1,23 +1,23 @@
 # Win2K-Reborn
 
-> **Run modern Windows applications natively on pure, unmodified Windows 2000 SP4 (5.00.2195) — with ZERO kernel modifications and ZERO `system32` pollution.**
->
-> **在纯粹的原版 Windows 2000 SP4（5.00.2195）上原生运行现代 Windows 应用程序——零内核修改、不依赖扩展内核、不替换任何 `C:\WINNT\system32` 系统文件。**
+**中文** | [English](https://github.com/Win2K-Reborn/.github/blob/main/profile/README_EN.md)
+
+> **在纯粹的原版 Windows 2000 SP4（5.00.2195）上原生运行现代 Windows 应用程序——零内核修改、不依赖黑翼猫扩展内核、不替换任何 `C:\WINNT\system32` 系统文件。**
 
 ---
 
-## 📦 Repositories / 项目列表
+## 📦 项目列表
 
-| Repository / 仓库 | Description / 说明 | Status / 状态 |
+| 仓库 | 说明 | 状态 |
 | :--- | :--- | :--- |
-| [**Win2K-Core**](https://github.com/Win2K-Reborn/Win2K-Core) | Zero-CRT user-mode Win32 API compatibility shims (`w2k_*.dll`), native Win2000 GUI installer stub, and debugging/profiling tools / 零 CRT 用户态兼容层、原生安装程序与调试工具集 | ✅ Active |
-| [**WeChat-Win2K**](https://github.com/Win2K-Reborn/WeChat-Win2K) | **WeChat 3.2.1.156** for pure vanilla Windows 2000 SP4 (Login, Chat, Avatars, Images, Installer) / 原版 Win2000 微信 3.2.1.156 适配 | ✅ Working |
-| [**QQ-Win2K**](https://github.com/Win2K-Reborn/QQ-Win2K) | **Tencent QQ 9.7.25.29417** for pure vanilla Windows 2000 SP4 (Login, Captcha, Chat, Image Viewer, Installer) / 原版 Win2000 腾讯 QQ 9.7.25 适配 | ✅ Working |
-| **Steam-Win2K** | **Steam (Win7 Final)** for pure vanilla Windows 2000 SP4 | 🚧 Coming Soon |
+| [**Win2K-Core**](https://github.com/Win2K-Reborn/Win2K-Core) | 零 CRT 用户态 Win32 API 兼容层（`w2k_*.dll`）、原生 Win2000 安装程序与诊断工具集 | ✅ 持续维护 |
+| [**WeChat-Win2K**](https://github.com/Win2K-Reborn/WeChat-Win2K) | 原版 Windows 2000 SP4 适配 **微信 3.2.1.156**（登录、聊天、头像、图片、文件、安装包） | ✅ 完美运行 |
+| [**QQ-Win2K**](https://github.com/Win2K-Reborn/QQ-Win2K) | 原版 Windows 2000 SP4 适配 **腾讯 QQ 9.7.25.29417**（密码框、验证码、聊天、图片查看器、安装包） | ✅ 完美运行 |
+| **Steam-Win2K** | 原版 Windows 2000 SP4 适配 **Steam（Win7 最终版）** | 🚧 开发中 |
 
 ---
 
-## ⚖️ Philosophy & Legal / 理念与声明
+## ⚖️ 核心理念与版权声明
 
-- **Pure Vanilla Win2000 SP4**: Every project runs strictly in user mode inside its own application directory — never touches `ntoskrnl.exe` or `C:\WINNT\system32`.
-- **100% Open Source (MIT)**: Only original C/Python source code, build scripts, and documentation are hosted here. No proprietary third-party binaries are redistributed.
+- **纯净原版 Win2000 SP4**：所有兼容层均严格运行在应用目录内的用户态（App-Local），绝不修改 `ntoskrnl.exe` 或 `C:\WINNT\system32`。
+- **100% MIT 开源**：本组织下所有仓库仅包含原创 C/Python 源码、构建脚本与文档，**不包含任何第三方闭源二进制文件**。
